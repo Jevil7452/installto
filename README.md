@@ -23,3 +23,7 @@ If you move the exe, run it again from the new place. Run it with no arguments t
 - The device list refreshes every two seconds. A device is preselected only if it is the only one ready.
 - If [Megler](Megler.cs) (an Android compatibility layer) is installed, it is listed as a target too, with or without adb. InstallTo opens the APK in it, as Megler's own Open with entry does, and closes. Megler asks and installs by itself; InstallTo does not learn the result.
 - One plain `.apk` at a time; split packages (`.apks`, `.xapk`) are not supported.
+
+## License
+
+[MIT](LICENSE)
