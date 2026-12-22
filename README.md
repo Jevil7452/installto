@@ -26,4 +26,4 @@ If you move the exe, run it again from the new place. Run it with no arguments t
 
 ## License
 
-[MIT](LICENSE)
+[0BSD](LICENSE)
